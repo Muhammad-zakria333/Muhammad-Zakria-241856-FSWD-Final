@@ -27,7 +27,7 @@ jobs:
 
       - name: Configure temporary credentials
         run: |
-          for key in DB_PASSWORD JWT_SECRET GRAFANA_PASSWORD; do
+          for key in DB_PASSWORD JWT_SECRET GRAFANA_PASSWORD CURATOR_PASSWORD EXAMINER_PASSWORD HISTORIAN_PASSWORD; do
             value=$(openssl rand -hex 32)
             echo "::add-mask::$value"
             echo "$key=$value" >> "$GITHUB_ENV"
@@ -46,13 +46,16 @@ jobs:
         run: docker compose config --quiet
 
       - name: Build Docker image
-        run: docker build -t palimpsest:exam .
+        run: docker compose build
 
       - name: Start Docker services
-        run: docker compose up -d --build --wait --wait-timeout 180
+        run: docker compose up -d --wait --wait-timeout 180
 
       - name: Check containers
         run: docker compose ps
+
+      - name: Verify application health
+        run: curl --fail --retry 10 --retry-delay 3 http://127.0.0.1:8080/health
 
       - name: Collect Docker logs
         if: always()
