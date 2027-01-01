@@ -1,0 +1,250 @@
+TAP version 13
+# Subtest: identical retry returns the original success
+ok 1 - identical retry returns the original success
+  ---
+  duration_ms: 1299.477299
+  type: 'test'
+  ...
+# Subtest: reused key with another meaning conflicts
+ok 2 - reused key with another meaning conflicts
+  ---
+  duration_ms: 16.265345
+  type: 'test'
+  ...
+# Subtest: unknown field is rejected
+ok 3 - unknown field is rejected
+  ---
+  duration_ms: 5.92869
+  type: 'test'
+  ...
+# Subtest: two commands on one version cannot both win
+ok 4 - two commands on one version cannot both win
+  ---
+  duration_ms: 11.823038
+  type: 'test'
+  ...
+# Subtest: rejected arrangement explains itself
+ok 5 - rejected arrangement explains itself
+  ---
+  duration_ms: 5.085168
+  type: 'test'
+  ...
+# Subtest: malformed check is a 400
+ok 6 - malformed check is a 400
+  ---
+  duration_ms: 6.183315
+  type: 'test'
+  ...
+# Subtest: edge
+ok 7 - edge
+  ---
+  duration_ms: 0.722511
+  type: 'test'
+  ...
+# Subtest: different colours
+ok 8 - different colours
+  ---
+  duration_ms: 0.211586
+  type: 'test'
+  ...
+# Subtest: unknown
+ok 9 - unknown
+  ---
+  duration_ms: 0.073176
+  type: 'test'
+  ...
+# Subtest: range
+ok 10 - range
+  ---
+  duration_ms: 0.072073
+  type: 'test'
+  ...
+# Subtest: opening account
+ok 11 - opening account
+  ---
+  duration_ms: 0.114225
+  type: 'test'
+  ...
+# Subtest: start
+ok 12 - start
+  ---
+  duration_ms: 0.196053
+  type: 'test'
+  ...
+# Subtest: inspection catalogue
+ok 13 - inspection catalogue
+  ---
+  duration_ms: 0.159225
+  type: 'test'
+  ...
+# Subtest: inspect
+ok 14 - inspect
+  ---
+  duration_ms: 0.455669
+  type: 'test'
+  ...
+# Subtest: left margin
+ok 15 - left margin
+  ---
+  duration_ms: 0.181193
+  type: 'test'
+  ...
+# Subtest: right margin
+ok 16 - right margin
+  ---
+  duration_ms: 0.207204
+  type: 'test'
+  ...
+# Subtest: same margin
+ok 17 - same margin
+  ---
+  duration_ms: 0.120633
+  type: 'test'
+  ...
+# Subtest: double unknown
+ok 18 - double unknown
+  ---
+  duration_ms: 0.042782
+  type: 'test'
+  ...
+# Subtest: sealed version
+ok 19 - sealed version
+  ---
+  duration_ms: 0.056466
+  type: 'test'
+  ...
+# Subtest: wrong role
+ok 20 - wrong role
+  ---
+  duration_ms: 0.282641
+  type: 'test'
+  ...
+# Subtest: stale version
+ok 21 - stale version
+  ---
+  duration_ms: 0.118378
+  type: 'test'
+  ...
+# Subtest: extraneous payload
+ok 22 - extraneous payload
+  ---
+  duration_ms: 0.082517
+  type: 'test'
+  ...
+# Subtest: pending cost
+ok 23 - pending cost
+  ---
+  duration_ms: 0.133733
+  type: 'test'
+  ...
+# Subtest: pending patch
+ok 24 - pending patch
+  ---
+  duration_ms: 0.17877
+  type: 'test'
+  ...
+# Subtest: wrong pending id
+ok 25 - wrong pending id
+  ---
+  duration_ms: 0.153873
+  type: 'test'
+  ...
+# Subtest: blank spends
+ok 26 - blank spends
+  ---
+  duration_ms: 0.185811
+  type: 'test'
+  ...
+# Subtest: blank does not filter
+ok 27 - blank does not filter
+  ---
+  duration_ms: 0.133745
+  type: 'test'
+  ...
+# Subtest: second blank rejected
+ok 28 - second blank rejected
+  ---
+  duration_ms: 0.223274
+  type: 'test'
+  ...
+# Subtest: blank revision rejected
+ok 29 - blank revision rejected
+  ---
+  duration_ms: 0.184633
+  type: 'test'
+  ...
+# Subtest: same answer rejected
+ok 30 - same answer rejected
+  ---
+  duration_ms: 0.150434
+  type: 'test'
+  ...
+# Subtest: revision budget unchanged
+ok 31 - revision budget unchanged
+  ---
+  duration_ms: 0.092037
+  type: 'test'
+  ...
+# Subtest: revision increment
+ok 32 - revision increment
+  ---
+  duration_ms: 0.081374
+  type: 'test'
+  ...
+# Subtest: flood opening counts
+ok 33 - flood opening counts
+  ---
+  duration_ms: 0.470297
+  type: 'test'
+  ...
+# Subtest: first reading counts
+ok 34 - first reading counts
+  ---
+  duration_ms: 0.211967
+  type: 'test'
+  ...
+# Subtest: second reading counts
+ok 35 - second reading counts
+  ---
+  duration_ms: 0.214
+  type: 'test'
+  ...
+# Subtest: second reading verdict
+ok 36 - second reading verdict
+  ---
+  duration_ms: 0.168941
+  type: 'test'
+  ...
+# Subtest: minimum evidence
+ok 37 - minimum evidence
+  ---
+  duration_ms: 0.139451
+  type: 'test'
+  ...
+# Subtest: opening policy
+ok 38 - opening policy
+  ---
+  duration_ms: 20.851548
+  type: 'test'
+  ...
+# Subtest: settled policy
+ok 39 - settled policy
+  ---
+  duration_ms: 0.2193
+  type: 'test'
+  ...
+# Subtest: published immutable
+ok 40 - published immutable
+  ---
+  duration_ms: 0.207685
+  type: 'test'
+  ...
+1..40
+# tests 40
+# suites 0
+# pass 40
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1723.795119
